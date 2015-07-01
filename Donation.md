@@ -1,4 +1,4 @@
-:beers:If you find my projects are helpful, please consider making a donation:beers:
+:beers:If you find my projects helpful, please consider making a donation:beers:
 
 ---
 
